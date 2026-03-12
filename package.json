@@ -1,0 +1,7 @@
+{
+  "name": "dummy-app",
+  "version": "1.0.0",
+  "description": "A lightweight nginx-based dummy application for testing purposes.",
+  "author": "Warathep K.",
+  "license": "MIT"
+}
